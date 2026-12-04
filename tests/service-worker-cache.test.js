@@ -7,7 +7,7 @@ const registration = readFileSync(new URL("../assets/js/pwa-register.js", import
 const vercel = JSON.parse(readFileSync(new URL("../vercel.json", import.meta.url), "utf8"));
 
 test("PWA cache uses the current security-page key and removes previous app caches", () => {
-  assert.match(serviceWorker, /const CACHE_NAME = "erikraft-ai-pwa-2026-12-04"/);
+  assert.match(serviceWorker, /const CACHE_NAME = "erikraft-ai-pwa-2026-12-04-selfxss2"/);
   assert.match(serviceWorker, /"\/selfxss.html"/);
   assert.match(serviceWorker, /"\/selfxss.js"/);
   assert.match(serviceWorker, /keys\.filter\(\(key\) => key\.startsWith\("erikraft-ai-pwa-"\) && key !== CACHE_NAME\)/);
