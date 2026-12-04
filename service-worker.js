@@ -1,5 +1,5 @@
-const CACHE_NAME = "erikraft-ai-pwa-2026-10-29";
-const APP_SHELL = ["/", "/manifest.webmanifest", "/assets/icons/erikraft-ai.svg"];
+const CACHE_NAME = "erikraft-ai-pwa-2026-12-04";
+const APP_SHELL = ["/", "/manifest.webmanifest", "/assets/icons/erikraft-ai.svg", "/selfxss.html", "/selfxss.js"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

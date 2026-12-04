@@ -6,8 +6,10 @@ const serviceWorker = readFileSync(new URL("../service-worker.js", import.meta.u
 const registration = readFileSync(new URL("../assets/js/pwa-register.js", import.meta.url), "utf8");
 const vercel = JSON.parse(readFileSync(new URL("../vercel.json", import.meta.url), "utf8"));
 
-test("PWA cache uses the 2026-10-29 release key and removes previous app caches", () => {
-  assert.match(serviceWorker, /const CACHE_NAME = "erikraft-ai-pwa-2026-10-29"/);
+test("PWA cache uses the current security-page key and removes previous app caches", () => {
+  assert.match(serviceWorker, /const CACHE_NAME = "erikraft-ai-pwa-2026-12-04"/);
+  assert.match(serviceWorker, /"\/selfxss.html"/);
+  assert.match(serviceWorker, /"\/selfxss.js"/);
   assert.match(serviceWorker, /keys\.filter\(\(key\) => key\.startsWith\("erikraft-ai-pwa-"\) && key !== CACHE_NAME\)/);
   assert.match(serviceWorker, /self\.skipWaiting\(\)/);
   assert.match(serviceWorker, /self\.clients\.claim\(\)/);
