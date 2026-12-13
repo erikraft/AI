@@ -1275,3 +1275,56 @@
 #donate .crypto-shared-address-note,#donate .crypto-safety-note { margin:14px 0 0; color:var(--muted); font-size:.8rem; line-height:1.6; }
 #donate .crypto-unavailable-notice { display:grid; gap:8px; border:1px solid var(--border); border-radius:12px; }
 @media(max-width:640px) { #donate .crypto-method-switcher { width:100%; } #donate .crypto-selector-menu { max-width:calc(100vw - 2rem); } #donate .crypto-wallet-actions { flex-direction:column; } #donate .crypto-wallet-actions .button { width:100%; flex:none; } }
+
+
+/* Keep the crypto dropdown inside the viewport on mobile and tablet. */
+@media (max-width: 1024px) {
+  #donate .crypto-payment-toolbar,
+  #donate .crypto-method-switcher {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  #donate .crypto-selector-menu {
+    right: auto;
+    left: 50%;
+    width: min(520px, calc(100vw - 2rem));
+    max-width: calc(100vw - 2rem);
+    min-width: 0;
+    box-sizing: border-box;
+    transform: translateX(-50%);
+  }
+
+  #donate .crypto-search-wrap,
+  #donate .crypto-search-wrap input,
+  #donate #donate .crypto-network-options,
+  #donate .crypto-network-list,
+  #donate .crypto-network-option {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  #donate .crypto-search-wrap input {
+    flex: 1 1 auto;
+  }
+
+  #donate .crypto-network-option {
+    grid-template-columns: 32px minmax(0, 1fr) minmax(0, auto);
+  }
+
+  #donate #donate .crypto-network-option-state {
+    max-width: 6rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 640px) {
+  #donate .crypto-selector-menu {
+    width: calc(100vw - 2rem);
+    max-width: calc(100vw - 2rem);
+  }
+}
