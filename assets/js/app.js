@@ -1686,6 +1686,8 @@ const translations = {
   }
 };
 translations["pt-BR"].donate_desc = "Se o ErikrafT AI™ é útil para você, apoie o projeto usando uma das 84 redes e criptomoedas disponíveis. Confira a rede e o endereço antes de enviar; transações na blockchain são irreversíveis.";
+translations["pt-BR"].bitcoin_note = "Confira a rede e o endereço selecionados antes de enviar. Transações na blockchain são irreversíveis.";
+translations.en.bitcoin_note = "Verify the selected network and address before sending. Blockchain transactions are irreversible.";
 translations.en.donate_desc = "If ErikrafT AI™ is useful to you, support the project using one of the 84 available networks and cryptocurrencies. Verify the network and address before sending; blockchain transactions are irreversible.";
 Object.assign(translations["pt-BR"], {
   filter_image_to_json: "Imagem → Prompt JSON",
