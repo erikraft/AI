@@ -1245,7 +1245,8 @@
 #donate .crypto-selector-menu { position:absolute; top:calc(100% + .45rem); left:0; width:100%; max-height:min(70vh,450px); padding:.55rem; overflow:hidden; border:1px solid var(--border); border-radius:12px; background:var(--panel); box-shadow:0 24px 70px rgba(0,0,0,.35); }
 #donate .crypto-search-wrap { display:flex; align-items:center; gap:.6rem; padding:.1rem .8rem; margin:0 0 .5rem; border:1px solid var(--border); border-radius:9px; background:var(--surface); color:var(--muted); }
 #donate .crypto-search-wrap input { width:100%; min-height:44px; border:0; outline:0; background:transparent; color:var(--text); }
-#donate .crypto-network-options { max-height:365px; overflow-y:auto; overscroll-behavior:contain; }
+#donate .crypto-network-options {
+    overflow-x: hidden; max-height:365px; overflow-y:auto; overscroll-behavior:contain; }
 #donate .crypto-network-group+.crypto-network-group { margin-top:.5rem; padding-top:.5rem; border-top:1px solid var(--border); }
 #donate .crypto-network-group h3 { position:sticky; top:0; z-index:1; padding:.45rem .55rem; margin:0; background:var(--panel); color:var(--muted); font-size:.7rem; text-transform:uppercase; }
 #donate .crypto-network-list { display:grid; gap:2px; }
@@ -1295,6 +1296,8 @@
     transform: translateX(-50%);
   }
 
+  #donate .crypto-selector-trigger,
+  #donate .crypto-selected-content,
   #donate .crypto-search-wrap,
   #donate .crypto-search-wrap input,
   #donate .crypto-network-options,
