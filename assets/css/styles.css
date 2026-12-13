@@ -1297,7 +1297,7 @@
 
   #donate .crypto-search-wrap,
   #donate .crypto-search-wrap input,
-  #donate #donate .crypto-network-options,
+  #donate .crypto-network-options,
   #donate .crypto-network-list,
   #donate .crypto-network-option {
     min-width: 0;
@@ -1313,7 +1313,7 @@
     grid-template-columns: 32px minmax(0, 1fr) minmax(0, auto);
   }
 
-  #donate #donate .crypto-network-option-state {
+  #donate .crypto-network-option-state {
     max-width: 6rem;
     overflow: hidden;
     text-overflow: ellipsis;
