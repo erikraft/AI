@@ -1281,7 +1281,6 @@
 @media (max-width: 1024px) {
   #donate .crypto-payment-toolbar,
   #donate .crypto-method-switcher {
-    width: 100%;
     max-width: 100%;
     min-width: 0;
   }
@@ -1323,7 +1322,11 @@
 }
 
 @media (max-width: 640px) {
+    #donate .crypto-method-switcher { width: 100%; }
+    
   #donate .crypto-selector-menu {
+    box-sizing: border-box;
+    min-width: 0;
     width: calc(100vw - 2rem);
     max-width: calc(100vw - 2rem);
   }
