@@ -1689,6 +1689,8 @@ translations["pt-BR"].donate_desc = "Se o ErikrafT AI™ é útil para você, ap
 translations["pt-BR"].bitcoin_note = "Confira a rede e o endereço selecionados antes de enviar. Transações na blockchain são irreversíveis.";
 translations.en.bitcoin_note = "Verify the selected network and address before sending. Blockchain transactions are irreversible.";
 translations.en.donate_desc = "If ErikrafT AI™ is useful to you, support the project using one of the 84 available networks and cryptocurrencies. Verify the network and address before sending; blockchain transactions are irreversible.";
+translations["pt-BR"].crypto_payment_methods = "Métodos de pagamento";
+translations.en.crypto_payment_methods = "Payment methods";
 Object.assign(translations["pt-BR"], {
   filter_image_to_json: "Imagem → Prompt JSON",
   image_to_json_button: "Converter imagem em JSON",
