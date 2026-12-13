@@ -49,6 +49,7 @@
   }
 
   document.addEventListener("click", (event) => {
+    if (!event.isTrusted) return;
     const target = event.target instanceof Element ? event.target.closest(CLICKABLE_SELECTOR) : null;
     if (!target || target.disabled || target.getAttribute("aria-disabled") === "true") return;
     playSyntheticClick();
