@@ -1242,11 +1242,13 @@
 #donate .crypto-selected-text { display:grid; gap:.12rem; min-width:0; }
 #donate .crypto-selected-text strong,#donate .crypto-selected-text small { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 #donate .crypto-selected-text small { color:var(--muted); }
-#donate .crypto-selector-menu { position:absolute; top:calc(100% + .45rem); left:0; width:100%; max-height:min(70vh,450px); padding:.55rem; overflow:hidden; border:1px solid var(--border); border-radius:12px; background:var(--panel); box-shadow:0 24px 70px rgba(0,0,0,.35); }
-#donate .crypto-search-wrap { display:flex; align-items:center; gap:.6rem; padding:.1rem .8rem; margin:0 0 .5rem; border:1px solid var(--border); border-radius:9px; background:var(--surface); color:var(--muted); }
+#donate .crypto-selector-menu { position:absolute; display:flex; flex-direction:column; min-height:0; box-sizing:border-box; top:calc(100% + .45rem); left:0; width:100%; max-height:min(70vh,450px); padding:.55rem; overflow:hidden; border:1px solid var(--border); border-radius:12px; background:var(--panel); box-shadow:0 24px 70px rgba(0,0,0,.35); }
+#donate .crypto-selector-menu[hidden] { display:none; }
+
+#donate .crypto-search-wrap { display:flex; flex:0 0 auto; align-items:center; gap:.6rem; padding:.1rem .8rem; margin:0 0 .5rem; border:1px solid var(--border); border-radius:9px; background:var(--surface); color:var(--muted); }
+#donate .crypto-search-wrap:focus-within { outline:2px solid var(--accent); outline-offset:2px; }
 #donate .crypto-search-wrap input { width:100%; min-height:44px; border:0; outline:0; background:transparent; color:var(--text); }
-#donate .crypto-network-options {
-    overflow-x: hidden; max-height:365px; overflow-y:auto; overscroll-behavior:contain; }
+#donate .crypto-network-options { flex:1 1 auto; min-height:0; max-height:none; overflow-x:hidden; overflow-y:auto; overscroll-behavior:contain; }
 #donate .crypto-network-group+.crypto-network-group { margin-top:.5rem; padding-top:.5rem; border-top:1px solid var(--border); }
 #donate .crypto-network-group h3 { position:sticky; top:0; z-index:1; padding:.45rem .55rem; margin:0; background:var(--panel); color:var(--muted); font-size:.7rem; text-transform:uppercase; }
 #donate .crypto-network-list { display:grid; gap:2px; }
