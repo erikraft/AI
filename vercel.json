@@ -94,6 +94,10 @@
   ],
   "rewrites": [
     {
+      "source": "/img/:path*",
+      "destination": "https://www.erikraft.com/img/:path*"
+    },
+    {
       "source": "/__/auth/(.*)",
       "destination": "https://erikraft-account.firebaseapp.com/__/auth/$1"
     },
